@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-cwNx5FLzQhJPlIlYljIArWqgPjqzjm1FrzB88aT6Aig='; style-src 'unsafe-inline'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-jfp3iJYSmW69LgcpAbEM7LhLmhJVXPSi/VZCYDniG2k='; style-src 'unsafe-inline'">
 <title>Conectando sua agenda…</title>
 <style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:90vh;color:#333}</style>
 </head>
@@ -13,8 +13,6 @@
 <p>Conectando sua agenda…</p>
 <script>
 // Huts Atende: retorno do login do Google. Repassa só state, code e error para o sistema.
-// O parâmetro iss (https://accounts.google.com) é deixado de fora porque o filtro
-// ModSecurity da hospedagem barra parâmetros que começam com https://.
 (function () {
   var src = new URLSearchParams(location.search), dst = new URLSearchParams();
   ['state', 'code', 'error'].forEach(function (k) { if (src.has(k)) dst.set(k, src.get(k)); });
